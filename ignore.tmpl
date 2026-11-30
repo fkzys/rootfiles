@@ -7,3 +7,6 @@ etc/pacman.d/hooks/block-nextcloud-user_c.hook
 {{ if not .laptop -}}
 etc/tmpfiles.d/battery.conf
 {{ end -}}
+{{ if not (index . "sing-box_socks") -}}
+opt/sing-box/socks.json
+{{ end -}}

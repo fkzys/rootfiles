@@ -7,7 +7,7 @@ Group=sing-box
 LogNamespace=sing-box
 
 WorkingDirectory=/opt/sing-box
-ExecStart=/opt/sing-box/sing-box run -c /opt/sing-box/config.json
+ExecStart=/opt/sing-box/sing-box run -C /opt/sing-box
 
 ProtectHome=tmpfs
 ProtectSystem=strict
