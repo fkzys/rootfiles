@@ -1,6 +1,9 @@
 [Match]
 Name=wl*
 
+[Link]
+RequiredForOnline={{ if not .laptop -}} no {{ else -}} yes {{- end }}
+
 [Network]
 DHCP=true
 LinkLocalAddressing=ipv6
